@@ -1,549 +1,222 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfólio | Ellen Raabe</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css">
-}
+    <title>Portfólio | Ellen Raabe</title>
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--bordo);
-    color: var(--bege);
-    line-height: 1.7;
-}
-
-header {
-    width: 92%;
-    margin: 22px auto;
-    padding: 18px 30px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 14px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-header h2 {
-    color: var(--bordo);
-    font-size: 23px;
-    font-weight: 900;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
-nav a {
-    color: var(--bordo);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-/* INÍCIO */
-
-.inicio {
-    width: 92%;
-    max-width: 1250px;
-    min-height: 600px;
-    margin: 25px auto 65px;
-    padding: 55px;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 40px;
-
-    background: var(--bordo);
-    border: 1px solid var(--bege);
-    border-radius: 20px;
-}
-
-.inicio h3 {
-    font-size: 13px;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.inicio h1 {
-    font-size: clamp(48px, 7vw, 85px);
-    line-height: 1;
-    letter-spacing: -4px;
-    margin-bottom: 25px;
-}
-
-.inicio p {
-    max-width: 480px;
-    font-size: 16px;
-    margin-bottom: 25px;
-}
-
-.foto {
-    width: 100%;
-    height: 470px;
-    overflow: hidden;
-    border-radius: 15px;
-    border: 1px solid var(--bege);
-}
-
-.foto img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 35%;
-    display: block;
-}
-
-/* BOTÕES */
-
-.botao {
-    display: inline-block;
-    padding: 13px 25px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 30px;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-    transition: .3s;
-}
-
-.botao:hover {
-    transform: translateY(-4px);
-}
-
-/* SEÇÕES */
-
-section:not(.inicio) {
-    width: 92%;
-    max-width: 1250px;
-    margin: 30px auto;
-    padding: 70px 7%;
-    border-radius: 18px;
-}
-
-.sobre, .formacao {
-    background: var(--bege);
-    color: var(--bordo);
-}
-
-.habilidades, .contato, .tcc {
-    background: var(--bordo);
-    color: var(--bege);
-    border: 1px solid var(--bege);
-}
-
-.titulo {
-    font-size: 38px;
-    line-height: 1.2;
-    margin-bottom: 30px;
-    letter-spacing: -2px;
-}
-
-.sobre .titulo,
-.formacao .titulo {
-    color: var(--bordo);
-}
-
-.habilidades .titulo,
-.contato .titulo,
-.tcc .titulo {
-    color: var(--bege);
-}
-
-.sobre p {
-    max-width: 850px;
-    font-size: 17px;
-    margin-bottom: 15px;
-}
-
-/* HABILIDADES */
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.card {
-    padding: 30px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 14px;
-    min-height: 170px;
-    transition: .3s;
-}
-
-.card:hover {
-    transform: translateY(-6px);
-}
-
-.card h3 {
-    font-size: 22px;
-    margin-bottom: 12px;
-}
-
-.card p {
-    font-size: 15px;
-}
-
-.numero {
-    display: block;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-
-/* FORMAÇÃO */
-
-.item {
-    padding: 25px;
-    margin-bottom: 17px;
-    background: var(--bordo);
-    color: var(--bege);
-    border-radius: 12px;
-    border-left: 5px solid var(--bege);
-}
-
-.item h3 {
-    font-size: 20px;
-    margin-bottom: 8px;
-}
-
-/* TCC */
-
-.tcc-box {
-    padding: 30px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 14px;
-}
-
-.tcc-box h3 {
-    font-size: 23px;
-    margin-bottom: 12px;
-}
-
-/* CONTATO */
-
-.contato p {
-    margin-bottom: 18px;
-    max-width: 600px;
-}
-
-.contato form {
-    max-width: 550px;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    margin-top: 25px;
-}
-
-input, textarea {
-    width: 100%;
-    padding: 15px;
-    background: var(--bege);
-    color: var(--bordo);
-    border: 1px solid var(--bege);
-    border-radius: 9px;
-    font-family: Arial, sans-serif;
-    font-size: 15px;
-}
-
-input::placeholder,
-textarea::placeholder {
-    color: var(--bordo);
-}
-
-textarea {
-    min-height: 130px;
-    resize: vertical;
-}
-
-button {
-    padding: 15px;
-    background: var(--bege);
-    color: var(--bordo);
-    border: none;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-/* RODAPÉ */
-
-footer {
-    width: 92%;
-    margin: 25px auto;
-    padding: 25px;
-    background: var(--bege);
-    color: var(--bordo);
-    text-align: center;
-    border-radius: 14px;
-    font-size: 13px;
-}
-
-/* RESPONSIVIDADE */
-
-@media (max-width: 760px) {
-
-    header {
-        justify-content: center;
-        gap: 18px;
-    }
-
-    nav {
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .inicio {
-        grid-template-columns: 1fr;
-        padding: 35px 25px;
-    }
-
-    .inicio h1 {
-        font-size: 55px;
-    }
-
-    .foto {
-        height: 390px;
-    }
-
-    section:not(.inicio) {
-        padding: 45px 25px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .titulo {
-        font-size: 30px;
-    }
-}
-
-@media (max-width: 420px) {
-    .inicio h1 {
-        font-size: 43px;
-    }
-
-    .foto {
-        height: 320px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-}
-</style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h2>ELLEN RAABE.</h2>
+    <!-- CABEÇALHO -->
 
-    <nav>
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#formacao">Formação</a>
-        <a href="#contato">Contato</a>
-    </nav>
-</header>
+    <header>
+        <h2>ELLEN RAABE.</h2>
 
-<main>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#formacao">Formação</a>
+            <a href="#tcc">Projeto</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
 
-<section class="inicio" id="inicio">
+    <main>
 
-    <div>
-        <h3>PORTFÓLIO PESSOAL · 2026</h3>
+        <!-- INÍCIO -->
 
-        <h1>
-            Olá, sou<br>
-            Ellen<br>
-            Raabe.
-        </h1>
+        <section class="inicio" id="inicio">
 
-        <p>
-            Sou estudante e técnica em Informática,
-            apaixonada por tecnologia, computadores
-            e desenvolvimento de soluções digitais.
-            Estou sempre buscando aprender e desenvolver
-            novas habilidades.
-        </p>
+            <div class="apresentacao">
 
-        <a href="#sobre" class="botao">
-            CONHEÇA MEU TRABALHO ↗
-        </a>
-    </div>
+                <h3>PORTFÓLIO PESSOAL · 2026</h3>
 
-    <div class="foto">
-    <img src="foto.png" alt="Foto de Ellen Raabe">
-</div>
-    
+                <h1>
+                    Olá, sou<br>
+                    Ellen<br>
+                    Raabe.
+                </h1>
 
-</section>
+                <p>
+                    Sou estudante e técnica em Informática,
+                    apaixonada por tecnologia, computadores
+                    e desenvolvimento de soluções digitais.
+                    Estou sempre buscando aprender e desenvolver
+                    novas habilidades.
+                </p>
 
-<section class="sobre" id="sobre">
+                <a href="#sobre" class="botao">
+                    CONHEÇA MEU TRABALHO ↗
+                </a>
 
-    <h2 class="titulo">Sobre mim.</h2>
+            </div>
 
-    <p>
-        Meu nome é Ellen Raabe. Tenho formação técnica
-        em Informática pelo CETEP e conhecimentos na
-        área de tecnologia e informática.
-    </p>
+            <div class="foto">
+                <img src="foto.png" alt="Foto de Ellen Raabe">
+            </div>
 
-    <p>
-        Durante minha trajetória, desenvolvi habilidades
-        com criação de páginas HTML, elaboração de
-        formulários e utilização do GitHub.
-    </p>
+        </section>
 
-    <p>
-        Também tive a oportunidade de trabalhar com
-        computadores pela Plataforma do Trabalhador,
-        ampliando meus conhecimentos e minha experiência
-        prática. Sou dedicada, responsável e estou sempre
-        buscando novos aprendizados.
-    </p>
+        <!-- SOBRE MIM -->
 
-</section>
+        <section class="sobre" id="sobre">
 
-<section class="habilidades" id="habilidades">
+            <h2 class="titulo">Sobre mim.</h2>
 
-    <h2 class="titulo">Minhas habilidades.</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <span class="numero">01 / HTML</span>
-            <h3>Desenvolvimento HTML</h3>
             <p>
-                Criação e estruturação de páginas utilizando HTML.
+                Meu nome é Ellen Raabe. Tenho formação técnica
+                em Informática pelo CETEP e conhecimentos na
+                área de tecnologia e informática.
             </p>
-        </div>
 
-        <div class="card">
-            <span class="numero">02 / WEB</span>
-            <h3>Criação de formulários</h3>
             <p>
-                Conhecimento na criação e estruturação de formulários.
+                Durante minha trajetória, desenvolvi habilidades
+                com criação de páginas HTML, elaboração de
+                formulários e utilização do GitHub.
             </p>
-        </div>
 
-        <div class="card">
-            <span class="numero">03 / GITHUB</span>
-            <h3>GitHub</h3>
             <p>
-                Organização e gerenciamento de projetos na plataforma.
+                Também tive a oportunidade de trabalhar com
+                computadores pela Plataforma do Trabalhador,
+                ampliando meus conhecimentos e minha experiência
+                prática. Sou dedicada, responsável e estou sempre
+                buscando novos aprendizados.
             </p>
-        </div>
 
-        <div class="card">
-            <span class="numero">04 / TI</span>
-            <h3>Informática</h3>
+        </section>
+
+        <!-- HABILIDADES -->
+
+        <section class="habilidades" id="habilidades">
+
+            <h2 class="titulo">Minhas habilidades.</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <span class="numero">01 / HTML</span>
+                    <h3>Desenvolvimento HTML</h3>
+                    <p>
+                        Criação e estruturação de páginas utilizando HTML.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <span class="numero">02 / WEB</span>
+                    <h3>Criação de formulários</h3>
+                    <p>
+                        Conhecimento na criação e estruturação de formulários.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <span class="numero">03 / GITHUB</span>
+                    <h3>GitHub</h3>
+                    <p>
+                        Organização e gerenciamento de projetos na plataforma.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <span class="numero">04 / TI</span>
+                    <h3>Informática</h3>
+                    <p>
+                        Conhecimentos em computadores e ferramentas digitais.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FORMAÇÃO -->
+
+        <section class="formacao" id="formacao">
+
+            <h2 class="titulo">Formação e experiências.</h2>
+
+            <div class="item">
+                <h3>Técnico em Informática</h3>
+                <p>
+                    Formação técnica realizada pelo CETEP,
+                    com conhecimentos na área de informática e tecnologia.
+                </p>
+            </div>
+
+            <div class="item">
+                <h3>Experiência profissional</h3>
+                <p>
+                    Experiência trabalhando com computadores
+                    pela Plataforma do Trabalhador.
+                </p>
+            </div>
+
+            <div class="item">
+                <h3>Cursos complementares</h3>
+                <p>
+                    Excel Básico e PowerPoint, ampliando conhecimentos
+                    em ferramentas de produtividade e apresentações.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- PROJETO / TCC -->
+
+        <section class="tcc" id="tcc">
+
+            <h2 class="titulo">Meu projeto.</h2>
+
+            <div class="tcc-box">
+
+                <h3>Energia Eólica Sustentável</h3>
+
+                <p>
+                    Defesa do Trabalho de Conclusão de Curso (TCC),
+                    abordando a importância das energias renováveis
+                    para o meio ambiente.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+
+        <section class="contato" id="contato">
+
+            <h2 class="titulo">Vamos nos conectar?</h2>
+
             <p>
-                Conhecimentos em computadores e ferramentas digitais.
+                Estou aberta a novas oportunidades, experiências
+                e aprendizados na área da tecnologia.
             </p>
-        </div>
 
-    </div>
+            <p>
+                Obrigada por visitar meu portfólio!
+            </p>
 
-</section>
+            <a href="mailto:reisdesouzaellen5@email.com" class="botao">
+                ENTRE EM CONTATO ↗
+            </a>
 
-<section class="formacao" id="formacao">
+        </section>
 
-    <h2 class="titulo">Formação e experiências.</h2>
+    </main>
 
-    <div class="item">
-        <h3>Técnico em Informática</h3>
-        <p>
-            Formação técnica realizada pelo CETEP,
-            com conhecimentos na área de informática e tecnologia.
-        </p>
-    </div>
+    <!-- RODAPÉ -->
 
-    <div class="item">
-        <h3>Experiência profissional</h3>
-        <p>
-            Experiência trabalhando com computadores
-            pela Plataforma do Trabalhador.
-        </p>
-    </div>
-
-    <div class="item">
-        <h3>Cursos complementares</h3>
-        <p>
-            Excel Básico e PowerPoint, ampliando conhecimentos
-            em ferramentas de produtividade e apresentações.
-        </p>
-    </div>
-
-</section>
-
-<section class="tcc" id="tcc">
-
-    <h2 class="titulo">Meu projeto.</h2>
-
-    <div class="tcc-box">
-        <h3>Energia Eólica Sustentável</h3>
-        <p>
-            Defesa do Trabalho de Conclusão de Curso (TCC),
-            abordando a importância das energias renováveis
-            para o meio ambiente.
-        </p>
-    </div>
-
-</section>
-
-<section class="contato" id="contato">
-
-    <h2 class="titulo">Vamos nos conectar?</h2>
-
-    <p>
-        Estou aberta a novas oportunidades, experiências
-        e aprendizados na área da tecnologia.
-    </p>
-
-    <p>Obrigada por visitar meu portfólio!</p>
-
-    <a href="mailto:reisdesouzaellen5@email.com" class="botao">
-        ENTRE EM CONTATO ↗
-    </a>
-
-</section>
-
-</main>
-
-<footer>
-    <p>© 2026 Ellen Raabe | Todos os direitos reservados.</p>
-    <p>Desenvolvido com HTML e CSS.</p>
-</footer>
+    <footer>
+        <p>© 2026 Ellen Raabe | Todos os direitos reservados.</p>
+        <p>Desenvolvido com HTML e CSS.</p>
+    </footer>
 
 </body>
 </html>
-
