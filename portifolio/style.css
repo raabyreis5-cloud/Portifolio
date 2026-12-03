@@ -270,12 +270,12 @@ section:not(.inicio) {
 
 /* FORMAÇÃO */
 
-.formacao { Cetep
+.formacao { 
     background: var(--bege);
     color: var(--bordo);
 }
 
-.formacao .titulo {Ensino médio completo 
+.formacao .titulo {
     color: var(--bordo);
 }
 
@@ -535,6 +535,7 @@ nav a,
 .item,
 .foto img {
     transition: all .3s ease;
+}
 
 /* =================================
    PROJETOS EM DESTAQUE
