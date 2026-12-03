@@ -270,12 +270,12 @@ section:not(.inicio) {
 
 /* FORMAÇÃO */
 
-.formacao {
+.formacao { Cetep
     background: var(--bege);
     color: var(--bordo);
 }
 
-.formacao .titulo {
+.formacao .titulo {Ensino médio completo 
     color: var(--bordo);
 }
 
@@ -535,6 +535,231 @@ nav a,
 .item,
 .foto img {
     transition: all .3s ease;
+
+/* =================================
+   PROJETOS EM DESTAQUE
+================================= */
+
+.projetos {
+    background: #F5EBD7;
+    color: #5A1728;
+    padding: 100px 8%;
 }
+
+.projetos-topo {
+    margin-bottom: 45px;
+}
+
+.projetos-topo span,
+.subtitulo {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.projetos-topo h2,
+.processo h2 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.projetos-topo h2 span,
+.processo h2 span {
+    color: #5A1728;
+}
+
+.projetos-topo p {
+    font-size: 16px;
+    max-width: 450px;
+    line-height: 1.7;
+}
+
+/* GRID DOS PROJETOS */
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.projeto-card {
+    cursor: pointer;
+}
+
+.projeto-img {
+    position: relative;
+    height: 330px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #5A1728;
+}
+
+.projeto-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.projeto-card:hover .projeto-img img {
+    transform: scale(1.06);
+}
+
+.projeto-img span {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #F5EBD7;
+    color: #5A1728;
+    padding: 8px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+}
+
+.projeto-info {
+    padding: 20px 0;
+}
+
+.projeto-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.projeto-info p {
+    font-size: 13px;
+    opacity: .75;
+}
+
+
+/* =================================
+   PROCESSO CRIATIVO
+================================= */
+
+.processo {
+    background: #5A1728;
+    color: #F5EBD7;
+    padding: 100px 8%;
+}
+
+.processo h2 {
+    max-width: 600px;
+    margin-bottom: 55px;
+}
+
+.processo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.processo-item {
+    border-top: 1px solid #F5EBD7;
+    padding-top: 20px;
+}
+
+.processo-item span {
+    font-size: 14px;
+    opacity: .7;
+}
+
+.processo-item h3 {
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.processo-item p {
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: .85;
+}
+
+
+/* =================================
+   CONVITE FINAL
+================================= */
+
+.convite {
+    background: #F5EBD7;
+    color: #5A1728;
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.convite span {
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.convite h2 {
+    font-size: clamp(35px, 6vw, 60px);
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.convite p {
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.convite a {
+    display: inline-block;
+    background: #5A1728;
+    color: #F5EBD7;
+    padding: 16px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.convite a:hover {
+    background: #F5EBD7;
+    color: #5A1728;
+    outline: 1px solid #5A1728;
+}
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+    .projetos,
+    .processo,
+    .convite {
+        padding: 70px 6%;
+    }
+
+    .projetos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .processo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projeto-img {
+        height: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .projetos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .processo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projeto-img {
+        height: 300px;
+    }
+
+}
+
 
    
