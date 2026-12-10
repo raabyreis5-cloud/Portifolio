@@ -1,117 +1,227 @@
 
-<!-- CARROSSEL DE EXPERIÊNCIAS -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Ellen Raabe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-<section class="experiencias" id="experiencias">
+<body>
 
-    <h2 class="titulo">Minha trajetória em imagens.</h2>
+    <header>
+        <h2>Ellen Raabe</h2>
 
-    <p class="descricao">
-        Momentos especiais, experiências e aprendizados
-        que fazem parte da minha trajetória.
-    </p>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#formacao">Formação</a>
+            <a href="#experiencias">Experiências</a>
+            <a href="#projeto">Projeto</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
 
-    <div class="carrossel">
+    <main>
 
-        <input type="radio" name="slide" id="slide1" checked>
-        <input type="radio" name="slide" id="slide2">
-        <input type="radio" name="slide" id="slide3">
-        <input type="radio" name="slide" id="slide4">
+        <!-- INÍCIO -->
+        <section class="inicio" id="inicio">
 
-        <div class="slides">
+            <div class="texto-inicio">
+                <p class="subtitulo">PORTFÓLIO PROFISSIONAL</p>
 
-            <!-- FOTO 1 -->
+                <h1>Olá, sou<br>Ellen Raabe.</h1>
 
-            <div class="slide s1">
-                <img src="imagens/reforco.jpg"
-                     alt="Auxiliar de reforço escolar">
+                <p>
+                    Seja bem-vindo(a) ao meu portfólio!
+                    Aqui apresento um pouco da minha trajetória,
+                    experiências, habilidades e objetivos profissionais.
+                </p>
 
-                <div class="legenda">
-                    <span>2022</span>
-                    <h3>Auxiliar de reforço escolar</h3>
-                    <p>
-                        Experiência auxiliando no aprendizado
-                        e desenvolvimento dos estudantes.
-                    </p>
-                </div>
+                <a href="#sobre" class="botao">Conheça meu perfil</a>
             </div>
 
-            <!-- FOTO 2 -->
-
-            <div class="slide s2">
-                <img src="imagens/farmacia.jpg"
-                     alt="Curso de atendente de farmácia">
-
-                <div class="legenda">
-                    <span>2023</span>
-                    <h3>Curso de Atendente de Farmácia</h3>
-                    <p>
-                        Qualificação profissional e aquisição
-                        de conhecimentos na área farmacêutica.
-                    </p>
-                </div>
+            <div class="imagem-inicio">
+                <img src="foto.png" alt="Foto de Ellen Raabe">
             </div>
 
-            <!-- FOTO 3 -->
+        </section>
 
-            <div class="slide s3">
-                <img src="imagens/conectar.jpg"
-                     alt="Projeto Conectar">
+        <!-- SOBRE -->
+        <section class="sobre" id="sobre">
 
-                <div class="legenda">
-                    <span>2026</span>
-                    <h3>Projeto Conectar</h3>
-                    <p>
-                        Participação no projeto, vivenciando
-                        novas experiências e aprendizados.
-                    </p>
+            <h2 class="titulo">Sobre mim</h2>
+
+            <p>
+                Sou uma pessoa dedicada, responsável e interessada em
+                aprender coisas novas. Busco desenvolver minhas habilidades,
+                adquirir experiências e crescer tanto pessoal quanto
+                profissionalmente. Tenho facilidade para aprender e gosto
+                de enfrentar novos desafios.
+            </p>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="habilidades" id="habilidades">
+
+            <h2 class="titulo">Minhas habilidades</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Comunicação</h3>
+                    <p>Facilidade para conversar, ouvir e compartilhar informações.</p>
                 </div>
+
+                <div class="card">
+                    <h3>Organização</h3>
+                    <p>Responsabilidade e planejamento na realização de atividades.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Trabalho em equipe</h3>
+                    <p>Colaboração e respeito no desenvolvimento de atividades em grupo.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Aprendizagem</h3>
+                    <p>Interesse em adquirir novos conhecimentos e desenvolver competências.</p>
+                </div>
+
             </div>
 
-            <!-- FOTO 4 -->
+        </section>
 
-            <div class="slide s4">
-                <img src="imagens/fbbr.jpg"
-                     alt="Visita à FBBR com o CPOP">
+        <!-- FORMAÇÃO -->
+        <section class="formacao" id="formacao">
 
-                <div class="legenda">
-                    <span>VISITA TÉCNICA</span>
-                    <h3>Visita à FBBR com o CPOP</h3>
-                    <p>
-                        Uma oportunidade de conhecer novos
-                        ambientes e ampliar conhecimentos.
-                    </p>
-                </div>
+            <h2 class="titulo">Formação acadêmica</h2>
+
+            <div class="formacao-conteudo">
+                <h3>Ensino Médio</h3>
+                <p>Formação acadêmica com desenvolvimento de conhecimentos e competências.</p>
             </div>
 
-        </div>
+        </section>
 
-        <!-- SETAS -->
+        <!-- EXPERIÊNCIAS E CARROSSEL -->
+        <section class="experiencias" id="experiencias">
 
-        <div class="navegacao">
+            <h2 class="titulo">Minha trajetória em imagens.</h2>
 
-            <label for="slide4" class="seta seta1">&#10094;</label>
-            <label for="slide2" class="seta seta1">&#10095;</label>
+            <p class="descricao">
+                Conheça alguns momentos importantes da minha trajetória.
+            </p>
 
-            <label for="slide1" class="seta seta2">&#10094;</label>
-            <label for="slide3" class="seta seta2">&#10095;</label>
+            <div class="carrossel">
 
-            <label for="slide2" class="seta seta3">&#10094;</label>
-            <label for="slide4" class="seta seta3">&#10095;</label>
+                <input type="radio" name="slide" id="foto1" checked>
+                <input type="radio" name="slide" id="foto2">
+                <input type="radio" name="slide" id="foto3">
 
-            <label for="slide3" class="seta seta4">&#10094;</label>
-            <label for="slide1" class="seta seta4">&#10095;</label>
+                <div class="lista-fotos">
 
-        </div>
+                    <div class="foto-slide">
+                        <img src="fotoauxiliar/foto01.jpg" alt="Auxiliar de reforço escolar">
 
-        <!-- INDICADORES -->
+                        <div class="legenda">
+                            <h3>Auxiliar de reforço escolar</h3>
+                            <p>
+                                2022 — Experiência auxiliando no aprendizado
+                                e desenvolvimento dos estudantes.
+                            </p>
+                        </div>
+                    </div>
 
-        <div class="indicadores">
-            <label for="slide1"></label>
-            <label for="slide2"></label>
-            <label for="slide3"></label>
-            <label for="slide4"></label>
-        </div>
+                    <div class="foto-slide">
+                        <img src="fotoauxiliar/foto02.jpg" alt="Curso de Atendente de Farmácia">
 
-    </div>
+                        <div class="legenda">
+                            <h3>Curso de Atendente de Farmácia</h3>
+                            <p>
+                                2023 — Qualificação profissional e aquisição
+                                de novos conhecimentos.
+                            </p>
+                        </div>
+                    </div>
 
-</section>
+                    <div class="foto-slide">
+                        <img src="fotoauxiliar/foto03.jpg" alt="Projeto Conectar">
+
+                        <div class="legenda">
+                            <h3>Projeto Conectar</h3>
+                            <p>
+                                2026 — Participação e desenvolvimento de
+                                novas experiências e aprendizados.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- SETAS -->
+                <div class="setas">
+
+                    <label for="foto3" class="seta seta-foto1 esquerda">&#10094;</label>
+                    <label for="foto2" class="seta seta-foto1 direita">&#10095;</label>
+
+                    <label for="foto1" class="seta seta-foto2 esquerda">&#10094;</label>
+                    <label for="foto3" class="seta seta-foto2 direita">&#10095;</label>
+
+                    <label for="foto2" class="seta seta-foto3 esquerda">&#10094;</label>
+                    <label for="foto1" class="seta seta-foto3 direita">&#10095;</label>
+
+                </div>
+
+                <!-- INDICADORES -->
+                <div class="pontos">
+                    <label for="foto1"></label>
+                    <label for="foto2"></label>
+                    <label for="foto3"></label>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETO -->
+        <section class="projeto" id="projeto">
+
+            <h2 class="titulo">Meu projeto</h2>
+
+            <div class="projeto-conteudo">
+                <h3>Projeto Conectar</h3>
+
+                <p>
+                    O Projeto Conectar representa uma oportunidade de
+                    aprendizado, desenvolvimento e troca de experiências.
+                    Por meio dele, pude ampliar meus conhecimentos e
+                    desenvolver novas habilidades.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contato" id="contato">
+
+            <h2 class="titulo">Entre em contato</h2>
+
+            <p>
+                Obrigada por conhecer um pouco da minha trajetória.
+                Estou aberta a novas oportunidades e experiências.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Ellen Raabe — Portfólio Profissional</p>
+    </footer>
+
+</body>
+</html>

@@ -1,12 +1,212 @@
 
-/* =================================
-   CARROSSEL DE EXPERIÊNCIAS
-   SOMENTE HTML E CSS
-================================= */
+:root {
+    --bordo: #5A1728;
+    --bege: #F5EBD7;
+    --branco: #FFFFFF;
+    --cinza: #6B6262;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bege);
+    color: var(--bordo);
+}
+
+/* CABEÇALHO */
+
+header {
+    background: var(--bordo);
+    color: var(--bege);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--bege);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* INÍCIO */
+
+.inicio {
+    min-height: 570px;
+    padding: 70px 10%;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.subtitulo {
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.inicio h1 {
+    font-size: 65px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.texto-inicio > p:not(.subtitulo) {
+    max-width: 520px;
+    line-height: 1.8;
+    color: var(--cinza);
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background: var(--bordo);
+    color: var(--bege);
+    padding: 14px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #78263B;
+}
+
+.imagem-inicio img {
+    width: 100%;
+    max-width: 360px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: auto;
+}
+
+/* SEÇÕES GERAIS */
+
+section:not(.inicio) {
+    padding: 65px 10%;
+}
+
+.titulo {
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* SOBRE */
+
+.sobre {
+    background: var(--bordo);
+    color: var(--bege);
+    text-align: center;
+}
+
+.sobre .titulo {
+    color: var(--bege);
+}
+
+.sobre p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* HABILIDADES */
+
+.habilidades {
+    background: var(--bege);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--bordo);
+    color: var(--bege);
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* FORMAÇÃO */
+
+.formacao {
+    background: var(--bordo);
+    color: var(--bege);
+    text-align: center;
+}
+
+.formacao .titulo {
+    color: var(--bege);
+}
+
+.formacao-conteudo {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border: 1px solid var(--bege);
+    border-radius: 12px;
+}
+
+.formacao-conteudo h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.formacao-conteudo p {
+    line-height: 1.7;
+}
+
+/* CARROSSEL */
 
 .experiencias {
     background: var(--bege);
     color: var(--bordo);
+    text-align: center;
 }
 
 .experiencias .titulo {
@@ -24,90 +224,80 @@
     position: relative;
     overflow: hidden;
     border-radius: 16px;
-    background: var(--bordo);
 }
 
 .carrossel input {
     display: none;
 }
 
-.slides {
+.lista-fotos {
     display: flex;
-    width: 400%;
-    transition: transform .6s ease;
+    width: 300%;
+    transition: transform 0.5s ease;
 }
 
-.slide {
-    width: 25%;
+.foto-slide {
+    width: 33.3333%;
     flex-shrink: 0;
-    position: relative;
+    background: var(--bordo);
 }
 
-.slide img {
+.foto-slide img {
     width: 100%;
     height: 430px;
-    display: block;
     object-fit: cover;
+    display: block;
 }
 
 .legenda {
     background: var(--bordo);
     color: var(--bege);
     padding: 25px;
-    min-height: 145px;
-}
-
-.legenda span {
-    font-size: 12px;
-    letter-spacing: 2px;
-    font-weight: bold;
+    min-height: 125px;
 }
 
 .legenda h3 {
     font-size: 23px;
-    margin: 8px 0;
+    margin-bottom: 8px;
 }
 
 .legenda p {
     font-size: 15px;
+    line-height: 1.6;
 }
 
-/* MOVIMENTAÇÃO DOS SLIDES */
+/* MOVIMENTAÇÃO */
 
-#slide1:checked ~ .slides {
+#foto1:checked ~ .lista-fotos {
     transform: translateX(0);
 }
 
-#slide2:checked ~ .slides {
-    transform: translateX(-25%);
+#foto2:checked ~ .lista-fotos {
+    transform: translateX(-33.3333%);
 }
 
-#slide3:checked ~ .slides {
-    transform: translateX(-50%);
-}
-
-#slide4:checked ~ .slides {
-    transform: translateX(-75%);
+#foto3:checked ~ .lista-fotos {
+    transform: translateX(-66.6666%);
 }
 
 /* SETAS */
 
 .seta {
+    display: none;
     position: absolute;
-    top: 42%;
+    top: 40%;
     transform: translateY(-50%);
     width: 42px;
     height: 42px;
     border-radius: 50%;
     background: var(--bege);
     color: var(--bordo);
-    display: none;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
     font-size: 20px;
-    z-index: 5;
-    transition: .3s;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.3s;
 }
 
 .seta:hover {
@@ -115,58 +305,139 @@
     transform: translateY(-50%) scale(1.1);
 }
 
-.seta1:nth-child(1),
-.seta2:nth-child(3),
-.seta3:nth-child(5),
-.seta4:nth-child(7) {
+.esquerda {
     left: 15px;
 }
 
-.seta1:nth-child(2),
-.seta2:nth-child(4),
-.seta3:nth-child(6),
-.seta4:nth-child(8) {
+.direita {
     right: 15px;
 }
 
-#slide1:checked ~ .navegacao .seta1,
-#slide2:checked ~ .navegacao .seta2,
-#slide3:checked ~ .navegacao .seta3,
-#slide4:checked ~ .navegacao .seta4 {
+#foto1:checked ~ .setas .seta-foto1,
+#foto2:checked ~ .setas .seta-foto2,
+#foto3:checked ~ .setas .seta-foto3 {
     display: flex;
 }
 
 /* INDICADORES */
 
-.indicadores {
+.pontos {
     display: flex;
     justify-content: center;
     gap: 12px;
-    padding: 18px;
+    padding: 20px;
 }
 
-.indicadores label {
-    width: 11px;
-    height: 11px;
+.pontos label {
+    width: 12px;
+    height: 12px;
+    background: #C6A9A9;
     border-radius: 50%;
-    background: #c6a9a9;
     cursor: pointer;
-    transition: .3s;
+    transition: 0.3s;
 }
 
-#slide1:checked ~ .indicadores label:nth-child(1),
-#slide2:checked ~ .indicadores label:nth-child(2),
-#slide3:checked ~ .indicadores label:nth-child(3),
-#slide4:checked ~ .indicadores label:nth-child(4) {
+#foto1:checked ~ .pontos label:nth-child(1),
+#foto2:checked ~ .pontos label:nth-child(2),
+#foto3:checked ~ .pontos label:nth-child(3) {
     background: var(--bordo);
     transform: scale(1.3);
+}
+
+/* PROJETO */
+
+.projeto {
+    background: var(--bordo);
+    color: var(--bege);
+    text-align: center;
+}
+
+.projeto .titulo {
+    color: var(--bege);
+}
+
+.projeto-conteudo {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    border: 1px solid var(--bege);
+    border-radius: 12px;
+}
+
+.projeto-conteudo h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.projeto-conteudo p {
+    line-height: 1.8;
+}
+
+/* CONTATO */
+
+.contato {
+    text-align: center;
+}
+
+.contato p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: var(--cinza);
+}
+
+/* RODAPÉ */
+
+footer {
+    background: var(--bordo);
+    color: var(--bege);
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
 }
 
 /* RESPONSIVIDADE */
 
 @media (max-width: 760px) {
 
-    .slide img {
+    header {
+        justify-content: center;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        grid-template-columns: 1fr;
+        padding: 35px 25px;
+        min-height: auto;
+    }
+
+    .inicio h1 {
+        font-size: 55px;
+    }
+
+    .imagem-inicio img {
+        height: 390px;
+    }
+
+    section:not(.inicio) {
+        padding: 45px 25px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo {
+        font-size: 30px;
+    }
+
+    .foto-slide img {
         height: 300px;
     }
 
@@ -191,11 +462,28 @@
 
 @media (max-width: 420px) {
 
-    .slide img {
+    .inicio h1 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .imagem-inicio img {
+        height: 320px;
+    }
+
+    .foto-slide img {
         height: 230px;
     }
 
     .legenda h3 {
         font-size: 17px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    header h2 {
+        font-size: 20px;
     }
 }
