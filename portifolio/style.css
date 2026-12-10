@@ -1,346 +1,201 @@
 
-/* ==========================================
-   PORTFÓLIO - ELLEN RAABE
-   ESTILO: CREATIVE DESIGN PORTFOLIO
-   PALETA: BORDÔ E BEGE
-========================================== */
+/* =================================
+   CARROSSEL DE EXPERIÊNCIAS
+   SOMENTE HTML E CSS
+================================= */
 
-/* CORES */
-
-:root {
-    --bordo: #5A1728;
-    --bege: #F5EBD7;
-}
-
-/* CONFIGURAÇÕES GERAIS */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--bordo);
-    color: var(--bege);
-    line-height: 1.7;
-}
-
-/* CABEÇALHO */
-
-header {
-    width: 92%;
-    margin: 22px auto;
-    padding: 18px 30px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 14px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-header h2 {
-    color: var(--bordo);
-    font-size: 23px;
-    font-weight: 900;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
-nav a {
-    color: var(--bordo);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-/* INÍCIO */
-
-.inicio {
-    width: 92%;
-    max-width: 1250px;
-    min-height: 600px;
-    margin: 25px auto 65px;
-    padding: 55px;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 40px;
-
-    background: var(--bordo);
-    border: 1px solid var(--bege);
-    border-radius: 20px;
-}
-
-.inicio h3 {
-    font-size: 13px;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.inicio h1 {
-    font-size: clamp(48px, 7vw, 85px);
-    line-height: 1;
-    letter-spacing: -4px;
-    margin-bottom: 25px;
-}
-
-.inicio p {
-    max-width: 480px;
-    font-size: 16px;
-    margin-bottom: 25px;
-}
-
-/* FOTO */
-
-.foto {
-    width: 100%;
-    height: 470px;
-    overflow: hidden;
-    border-radius: 15px;
-    border: 1px solid var(--bege);
-}
-
-.foto img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 35%;
-    display: block;
-}
-
-/* BOTÕES */
-
-.botao {
-    display: inline-block;
-    padding: 13px 25px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 30px;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-    transition: .3s;
-}
-
-.botao:hover {
-    transform: translateY(-4px);
-}
-
-/* SEÇÕES */
-
-section:not(.inicio) {
-    width: 92%;
-    max-width: 1250px;
-    margin: 30px auto;
-    padding: 70px 7%;
-    border-radius: 18px;
-}
-
-.sobre,
-.formacao {
+.experiencias {
     background: var(--bege);
     color: var(--bordo);
 }
 
-.habilidades,
-.contato,
-.tcc {
-    background: var(--bordo);
-    color: var(--bege);
-    border: 1px solid var(--bege);
+.experiencias .titulo {
+    color: var(--bordo);
 }
 
-/* TÍTULOS */
-
-.titulo {
-    font-size: 38px;
-    line-height: 1.2;
+.descricao {
     margin-bottom: 30px;
-    letter-spacing: -2px;
+    font-size: 16px;
 }
 
-.sobre .titulo,
-.formacao .titulo {
-    color: var(--bordo);
-}
-
-.habilidades .titulo,
-.contato .titulo,
-.tcc .titulo {
-    color: var(--bege);
-}
-
-/* SOBRE */
-
-.sobre p {
+.carrossel {
     max-width: 850px;
-    font-size: 17px;
-    margin-bottom: 15px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--bordo);
 }
 
-/* HABILIDADES */
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+.carrossel input {
+    display: none;
 }
 
-.card {
-    padding: 30px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 14px;
-    min-height: 170px;
-    transition: .3s;
+.slides {
+    display: flex;
+    width: 400%;
+    transition: transform .6s ease;
 }
 
-.card:hover {
-    transform: translateY(-6px);
+.slide {
+    width: 25%;
+    flex-shrink: 0;
+    position: relative;
 }
 
-.card h3 {
-    font-size: 22px;
-    margin-bottom: 12px;
+.slide img {
+    width: 100%;
+    height: 430px;
+    display: block;
+    object-fit: cover;
 }
 
-.card p {
+.legenda {
+    background: var(--bordo);
+    color: var(--bege);
+    padding: 25px;
+    min-height: 145px;
+}
+
+.legenda span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.legenda h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.legenda p {
     font-size: 15px;
 }
 
-.numero {
-    display: block;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 15px;
+/* MOVIMENTAÇÃO DOS SLIDES */
+
+#slide1:checked ~ .slides {
+    transform: translateX(0);
 }
 
-/* FORMAÇÃO */
-
-.item {
-    padding: 25px;
-    margin-bottom: 17px;
-    background: var(--bordo);
-    color: var(--bege);
-    border-radius: 12px;
-    border-left: 5px solid var(--bege);
+#slide2:checked ~ .slides {
+    transform: translateX(-25%);
 }
 
-.item h3 {
+#slide3:checked ~ .slides {
+    transform: translateX(-50%);
+}
+
+#slide4:checked ~ .slides {
+    transform: translateX(-75%);
+}
+
+/* SETAS */
+
+.seta {
+    position: absolute;
+    top: 42%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--bege);
+    color: var(--bordo);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
     font-size: 20px;
-    margin-bottom: 8px;
+    z-index: 5;
+    transition: .3s;
 }
 
-/* PROJETO / TCC */
-
-.tcc-box {
-    padding: 30px;
-    background: var(--bege);
-    color: var(--bordo);
-    border-radius: 14px;
+.seta:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.1);
 }
 
-.tcc-box h3 {
-    font-size: 23px;
-    margin-bottom: 12px;
+.seta1:nth-child(1),
+.seta2:nth-child(3),
+.seta3:nth-child(5),
+.seta4:nth-child(7) {
+    left: 15px;
 }
 
-/* CONTATO */
-
-.contato p {
-    margin-bottom: 18px;
-    max-width: 600px;
+.seta1:nth-child(2),
+.seta2:nth-child(4),
+.seta3:nth-child(6),
+.seta4:nth-child(8) {
+    right: 15px;
 }
 
-/* RODAPÉ */
-
-footer {
-    width: 92%;
-    margin: 25px auto;
-    padding: 25px;
-    background: var(--bege);
-    color: var(--bordo);
-    text-align: center;
-    border-radius: 14px;
-    font-size: 13px;
+#slide1:checked ~ .navegacao .seta1,
+#slide2:checked ~ .navegacao .seta2,
+#slide3:checked ~ .navegacao .seta3,
+#slide4:checked ~ .navegacao .seta4 {
+    display: flex;
 }
 
-/* RESPONSIVIDADE - TABLETS E CELULARES */
+/* INDICADORES */
+
+.indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px;
+}
+
+.indicadores label {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #c6a9a9;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#slide1:checked ~ .indicadores label:nth-child(1),
+#slide2:checked ~ .indicadores label:nth-child(2),
+#slide3:checked ~ .indicadores label:nth-child(3),
+#slide4:checked ~ .indicadores label:nth-child(4) {
+    background: var(--bordo);
+    transform: scale(1.3);
+}
+
+/* RESPONSIVIDADE */
 
 @media (max-width: 760px) {
 
-    header {
-        justify-content: center;
-        gap: 18px;
+    .slide img {
+        height: 300px;
+    }
+
+    .legenda {
         padding: 20px;
     }
 
-    nav {
-        justify-content: center;
-        gap: 15px;
+    .legenda h3 {
+        font-size: 19px;
     }
 
-    .inicio {
-        grid-template-columns: 1fr;
-        padding: 35px 25px;
-        min-height: auto;
+    .legenda p {
+        font-size: 14px;
     }
 
-    .inicio h1 {
-        font-size: 55px;
-    }
-
-    .foto {
-        height: 390px;
-    }
-
-    section:not(.inicio) {
-        padding: 45px 25px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .titulo {
-        font-size: 30px;
+    .seta {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
     }
 }
 
-/* CELULARES PEQUENOS */
-
 @media (max-width: 420px) {
 
-    .inicio h1 {
-        font-size: 43px;
-        letter-spacing: -2px;
+    .slide img {
+        height: 230px;
     }
 
-    .foto {
-        height: 320px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    header h2 {
-        font-size: 20px;
+    .legenda h3 {
+        font-size: 17px;
     }
 }
