@@ -1,222 +1,117 @@
 
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!-- CARROSSEL DE EXPERIÊNCIAS -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<section class="experiencias" id="experiencias">
 
-    <title>Portfólio | Ellen Raabe</title>
+    <h2 class="titulo">Minha trajetória em imagens.</h2>
 
-    <link rel="stylesheet" href="style.css">
-</head>
+    <p class="descricao">
+        Momentos especiais, experiências e aprendizados
+        que fazem parte da minha trajetória.
+    </p>
 
-<body>
+    <div class="carrossel">
 
-    <!-- CABEÇALHO -->
+        <input type="radio" name="slide" id="slide1" checked>
+        <input type="radio" name="slide" id="slide2">
+        <input type="radio" name="slide" id="slide3">
+        <input type="radio" name="slide" id="slide4">
 
-    <header>
-        <h2>ELLEN RAABE.</h2>
+        <div class="slides">
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#habilidades">Habilidades</a>
-            <a href="#formacao">Formação</a>
-            <a href="#tcc">Projeto</a>
-            <a href="#contato">Contato</a>
-        </nav>
-    </header>
+            <!-- FOTO 1 -->
 
-    <main>
+            <div class="slide s1">
+                <img src="imagens/reforco.jpg"
+                     alt="Auxiliar de reforço escolar">
 
-        <!-- INÍCIO -->
-
-        <section class="inicio" id="inicio">
-
-            <div class="apresentacao">
-
-                <h3>PORTFÓLIO PESSOAL · 2026</h3>
-
-                <h1>
-                    Olá, sou<br>
-                    Ellen<br>
-                    Raabe.
-                </h1>
-
-                <p>
-                    Sou estudante e técnica em Informática,
-                    apaixonada por tecnologia, computadores
-                    e desenvolvimento de soluções digitais.
-                    Estou sempre buscando aprender e desenvolver
-                    novas habilidades.
-                </p>
-
-                <a href="#sobre" class="botao">
-                    CONHEÇA MEU TRABALHO ↗
-                </a>
-
-            </div>
-
-            <div class="foto">
-                <img src="foto.png" alt="Foto de Ellen Raabe">
-            </div>
-
-        </section>
-
-        <!-- SOBRE MIM -->
-
-        <section class="sobre" id="sobre">
-
-            <h2 class="titulo">Sobre mim.</h2>
-
-            <p>
-                Meu nome é Ellen Raabe. Tenho formação técnica
-                em Informática pelo CETEP e conhecimentos na
-                área de tecnologia e informática.
-            </p>
-
-            <p>
-                Durante minha trajetória, desenvolvi habilidades
-                com criação de páginas HTML, elaboração de
-                formulários e utilização do GitHub.
-            </p>
-
-            <p>
-                Também tive a oportunidade de trabalhar com
-                computadores pela Plataforma do Trabalhador,
-                ampliando meus conhecimentos e minha experiência
-                prática. Sou dedicada, responsável e estou sempre
-                buscando novos aprendizados.
-            </p>
-
-        </section>
-
-        <!-- HABILIDADES -->
-
-        <section class="habilidades" id="habilidades">
-
-            <h2 class="titulo">Minhas habilidades.</h2>
-
-            <div class="cards">
-
-                <div class="card">
-                    <span class="numero">01 / HTML</span>
-                    <h3>Desenvolvimento HTML</h3>
+                <div class="legenda">
+                    <span>2022</span>
+                    <h3>Auxiliar de reforço escolar</h3>
                     <p>
-                        Criação e estruturação de páginas utilizando HTML.
+                        Experiência auxiliando no aprendizado
+                        e desenvolvimento dos estudantes.
                     </p>
                 </div>
+            </div>
 
-                <div class="card">
-                    <span class="numero">02 / WEB</span>
-                    <h3>Criação de formulários</h3>
+            <!-- FOTO 2 -->
+
+            <div class="slide s2">
+                <img src="imagens/farmacia.jpg"
+                     alt="Curso de atendente de farmácia">
+
+                <div class="legenda">
+                    <span>2023</span>
+                    <h3>Curso de Atendente de Farmácia</h3>
                     <p>
-                        Conhecimento na criação e estruturação de formulários.
+                        Qualificação profissional e aquisição
+                        de conhecimentos na área farmacêutica.
                     </p>
                 </div>
+            </div>
 
-                <div class="card">
-                    <span class="numero">03 / GITHUB</span>
-                    <h3>GitHub</h3>
+            <!-- FOTO 3 -->
+
+            <div class="slide s3">
+                <img src="imagens/conectar.jpg"
+                     alt="Projeto Conectar">
+
+                <div class="legenda">
+                    <span>2026</span>
+                    <h3>Projeto Conectar</h3>
                     <p>
-                        Organização e gerenciamento de projetos na plataforma.
+                        Participação no projeto, vivenciando
+                        novas experiências e aprendizados.
                     </p>
                 </div>
+            </div>
 
-                <div class="card">
-                    <span class="numero">04 / TI</span>
-                    <h3>Informática</h3>
+            <!-- FOTO 4 -->
+
+            <div class="slide s4">
+                <img src="imagens/fbbr.jpg"
+                     alt="Visita à FBBR com o CPOP">
+
+                <div class="legenda">
+                    <span>VISITA TÉCNICA</span>
+                    <h3>Visita à FBBR com o CPOP</h3>
                     <p>
-                        Conhecimentos em computadores e ferramentas digitais.
+                        Uma oportunidade de conhecer novos
+                        ambientes e ampliar conhecimentos.
                     </p>
                 </div>
-
             </div>
 
-        </section>
+        </div>
 
-        <!-- FORMAÇÃO -->
+        <!-- SETAS -->
 
-        <section class="formacao" id="formacao">
+        <div class="navegacao">
 
-            <h2 class="titulo">Formação e experiências.</h2>
+            <label for="slide4" class="seta seta1">&#10094;</label>
+            <label for="slide2" class="seta seta1">&#10095;</label>
 
-            <div class="item">
-                <h3>Técnico em Informática</h3>
-                <p>
-                    Formação técnica realizada pelo CETEP,
-                    com conhecimentos na área de informática e tecnologia.
-                </p>
-            </div>
+            <label for="slide1" class="seta seta2">&#10094;</label>
+            <label for="slide3" class="seta seta2">&#10095;</label>
 
-            <div class="item">
-                <h3>Experiência profissional</h3>
-                <p>
-                    Experiência trabalhando com computadores
-                    pela Plataforma do Trabalhador.
-                </p>
-            </div>
+            <label for="slide2" class="seta seta3">&#10094;</label>
+            <label for="slide4" class="seta seta3">&#10095;</label>
 
-            <div class="item">
-                <h3>Cursos complementares</h3>
-                <p>
-                    Excel Básico e PowerPoint, ampliando conhecimentos
-                    em ferramentas de produtividade e apresentações.
-                </p>
-            </div>
+            <label for="slide3" class="seta seta4">&#10094;</label>
+            <label for="slide1" class="seta seta4">&#10095;</label>
 
-        </section>
+        </div>
 
-        <!-- PROJETO / TCC -->
+        <!-- INDICADORES -->
 
-        <section class="tcc" id="tcc">
+        <div class="indicadores">
+            <label for="slide1"></label>
+            <label for="slide2"></label>
+            <label for="slide3"></label>
+            <label for="slide4"></label>
+        </div>
 
-            <h2 class="titulo">Meu projeto.</h2>
+    </div>
 
-            <div class="tcc-box">
-
-                <h3>Energia Eólica Sustentável</h3>
-
-                <p>
-                    Defesa do Trabalho de Conclusão de Curso (TCC),
-                    abordando a importância das energias renováveis
-                    para o meio ambiente.
-                </p>
-
-            </div>
-
-        </section>
-
-        <!-- CONTATO -->
-
-        <section class="contato" id="contato">
-
-            <h2 class="titulo">Vamos nos conectar?</h2>
-
-            <p>
-                Estou aberta a novas oportunidades, experiências
-                e aprendizados na área da tecnologia.
-            </p>
-
-            <p>
-                Obrigada por visitar meu portfólio!
-            </p>
-
-            <a href="mailto:reisdesouzaellen5@email.com" class="botao">
-                ENTRE EM CONTATO ↗
-            </a>
-
-        </section>
-
-    </main>
-
-    <!-- RODAPÉ -->
-
-    <footer>
-        <p>© 2026 Ellen Raabe | Todos os direitos reservados.</p>
-        <p>Desenvolvido com HTML e CSS.</p>
-    </footer>
-
-</body>
-</html>
+</section>
