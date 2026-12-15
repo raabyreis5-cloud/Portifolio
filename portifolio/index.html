@@ -1,12 +1,13 @@
 
-<!DOCTYPE html><html      lang="pt-BR">
+
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio | Ellen Raabe</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <header>
@@ -18,6 +19,7 @@
             <a href="#habilidades">Habilidades</a>
             <a href="#formacao">Formação</a>
             <a href="#experiencias">Experiências</a>
+            <a href="#certificados">Certificados</a>
             <a href="#projeto">Projeto</a>
             <a href="#contato">Contato</a>
         </nav>
@@ -27,7 +29,6 @@
 
         <!-- INÍCIO -->
         <section class="inicio" id="inicio">
-
             <div class="texto-inicio">
                 <p class="subtitulo">PORTFÓLIO PROFISSIONAL</p>
 
@@ -43,15 +44,12 @@
             </div>
 
             <div class="imagem-inicio">
-                <<img src="fotoauxiliar/foto0.jpg" alt="portifolio/fotoauxiliar/foto0.jpg">
-
+                <img src="fotoauxiliar/foto0.jpg" alt="Foto de Ellen Raabe">
             </div>
-
         </section>
 
         <!-- SOBRE -->
         <section class="sobre" id="sobre">
-
             <h2 class="titulo">Sobre mim</h2>
 
             <p>
@@ -61,16 +59,13 @@
                 profissionalmente. Tenho facilidade para aprender e gosto
                 de enfrentar novos desafios.
             </p>
-
         </section>
 
         <!-- HABILIDADES -->
         <section class="habilidades" id="habilidades">
-
             <h2 class="titulo">Minhas habilidades</h2>
 
             <div class="cards">
-
                 <div class="card">
                     <h3>Comunicação</h3>
                     <p>Facilidade para conversar, ouvir e compartilhar informações.</p>
@@ -90,34 +85,28 @@
                     <h3>Aprendizagem</h3>
                     <p>Interesse em adquirir novos conhecimentos e desenvolver competências.</p>
                 </div>
-
             </div>
-
         </section>
 
         <!-- FORMAÇÃO -->
         <section class="formacao" id="formacao">
-
             <h2 class="titulo">Formação acadêmica</h2>
 
             <div class="formacao-conteudo">
                 <h3>Ensino Médio</h3>
                 <p>Formação acadêmica com desenvolvimento de conhecimentos e competências.</p>
             </div>
-
         </section>
 
-        <!-- EXPERIÊNCIAS E CARROSSEL -->
+        <!-- EXPERIÊNCIAS -->
         <section class="experiencias" id="experiencias">
-
-            <h2 class="titulo">Minha trajetória em imagens.</h2>
+            <h2 class="titulo">Minha trajetória em imagens</h2>
 
             <p class="descricao">
                 Conheça alguns momentos importantes da minha trajetória.
             </p>
 
             <div class="carrossel">
-
                 <input type="radio" name="slide" id="foto1" checked>
                 <input type="radio" name="slide" id="foto2">
                 <input type="radio" name="slide" id="foto3">
@@ -162,9 +151,8 @@
 
                 </div>
 
-                <!-- SETAS -->
+                <!-- SETAS DO CARROSSEL -->
                 <div class="setas">
-
                     <label for="foto3" class="seta seta-foto1 esquerda">&#10094;</label>
                     <label for="foto2" class="seta seta-foto1 direita">&#10095;</label>
 
@@ -173,7 +161,6 @@
 
                     <label for="foto2" class="seta seta-foto3 esquerda">&#10094;</label>
                     <label for="foto1" class="seta seta-foto3 direita">&#10095;</label>
-
                 </div>
 
                 <!-- INDICADORES -->
@@ -182,39 +169,113 @@
                     <label for="foto2"></label>
                     <label for="foto3"></label>
                 </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICADOS -->
+        <section class="certificados" id="certificados">
+            <h2 class="titulo">Certificados e Qualificações</h2>
+
+            <p class="descricao">
+                Conheça alguns dos cursos e certificados que fazem parte
+                da minha trajetória de aprendizagem.
+            </p>
+
+            <div class="carrossel-certificados">
+                <input type="radio" name="certificado" id="cert1" checked>
+                <input type="radio" name="certificado" id="cert2">
+                <input type="radio" name="certificado" id="cert3">
+                <input type="radio" name="certificado" id="cert4">
+
+                <div class="lista-certificados">
+
+                    <div class="certificado-slide">
+                        <img src="fotoauxiliar/certificado1.jpg" alt="Certificado de HTML e estruturação de páginas web">
+
+                        <div class="legenda-certificado">
+                            <h3>HTML e estruturação de páginas web</h3>
+                            <p>Conhecimentos em criação e estruturação de páginas web.</p>
+                        </div>
+                    </div>
+
+                    <div class="certificado-slide">
+                        <img src="fotoauxiliar/certificado2.jpg" alt="Certificado de criação de formulários">
+
+                        <div class="legenda-certificado">
+                            <h3>Criação de formulários</h3>
+                            <p>Aprendizado sobre criação e organização de formulários.</p>
+                        </div>
+                    </div>
+
+                    <div class="certificado-slide">
+                        <img src="fotoauxiliar/certificado3.jpg" alt="Certificado de GitHub">
+
+                        <div class="legenda-certificado">
+                            <h3>GitHub e organização de projetos</h3>
+                            <p>Conhecimentos em organização e gerenciamento de projetos.</p>
+                        </div>
+                    </div>
+
+                    <div class="certificado-slide">
+                        <img src="fotoauxiliar/certificado4.jpg" alt="Certificado de informática">
+
+                        <div class="legenda-certificado">
+                            <h3>Informática e ferramentas digitais</h3>
+                            <p>Aprendizado em informática e utilização de ferramentas digitais.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- SETAS DOS CERTIFICADOS -->
+                <div class="setas-certificados">
+                    <label for="cert4" class="seta-cert seta-cert1 esquerda">&#10094;</label>
+                    <label for="cert2" class="seta-cert seta-cert1 direita">&#10095;</label>
+
+                    <label for="cert1" class="seta-cert seta-cert2 esquerda">&#10094;</label>
+                    <label for="cert3" class="seta-cert seta-cert2 direita">&#10095;</label>
+
+                    <label for="cert2" class="seta-cert seta-cert3 esquerda">&#10094;</label>
+                    <label for="cert4" class="seta-cert seta-cert3 direita">&#10095;</label>
+
+                    <label for="cert3" class="seta-cert seta-cert4 esquerda">&#10094;</label>
+                    <label for="cert1" class="seta-cert seta-cert4 direita">&#10095;</label>
+                </div>
+
+                <!-- INDICADORES DOS CERTIFICADOS -->
+                <div class="pontos-certificados">
+                    <label for="cert1"></label>
+                    <label for="cert2"></label>
+                    <label for="cert3"></label>
+                    <label for="cert4"></label>
+                </div>
 
             </div>
-
         </section>
 
         <!-- PROJETO -->
         <section class="projeto" id="projeto">
-
-            <h2 class="titulo">Meu projeto</h2>
+            <h2 class="titulo">Projeto</h2>
 
             <div class="projeto-conteudo">
                 <h3>Projeto Conectar</h3>
 
                 <p>
-                    O Projeto Conectar representa uma oportunidade de
-                    aprendizado, desenvolvimento e troca de experiências.
-                    Por meio dele, pude ampliar meus conhecimentos e
-                    desenvolver novas habilidades.
+                    O Projeto Conectar faz parte da minha trajetória de experiências
+                    e aprendizados. Essa participação contribuiu para ampliar meus
+                    conhecimentos e desenvolver novas habilidades.
                 </p>
             </div>
-
         </section>
 
         <!-- CONTATO -->
         <section class="contato" id="contato">
-
             <h2 class="titulo">Entre em contato</h2>
 
             <p>
                 Obrigada por conhecer um pouco da minha trajetória.
                 Estou aberta a novas oportunidades e experiências.
             </p>
-
         </section>
 
     </main>

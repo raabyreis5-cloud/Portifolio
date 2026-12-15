@@ -98,12 +98,21 @@ nav a:hover {
     background: #78263B;
 }
 
+/* FOTO REDONDA SEM CORTAR */
+
+.imagem-inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .imagem-inicio img {
-    width: 100%;
-    max-width: 360px;
-    height: 430px;
-    object-fit: cover;
-    border-radius: 15px;
+    width: 360px;
+    height: 360px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: contain;
+    background: var(--branco);
     display: block;
     margin: auto;
 }
@@ -422,7 +431,8 @@ footer {
     }
 
     .imagem-inicio img {
-        height: 390px;
+        width: 320px;
+        height: 320px;
     }
 
     section:not(.inicio) {
@@ -468,7 +478,8 @@ footer {
     }
 
     .imagem-inicio img {
-        height: 320px;
+        width: 270px;
+        height: 270px;
     }
 
     .foto-slide img {
@@ -487,3 +498,4 @@ footer {
         font-size: 20px;
     }
 }
+
